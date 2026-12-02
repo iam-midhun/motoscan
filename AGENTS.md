@@ -1,57 +1,28 @@
 # MotoScan Project Rules
 
-## Product direction
+## Product
 
-- Build MotoScan from scratch as an independent Android-first OBD-II diagnostic app.
-- Use React Native, Expo, TypeScript, and Expo Router.
-- Store user and diagnostic data locally with SQLite; design for offline use.
-- Do not add login, cloud services, Supabase, Firebase, analytics, or remote data dependencies to the initial version.
-- Treat iOS as a possible later target. Keep platform-specific code behind clear interfaces, while prioritizing Android behavior.
-- Bluetooth Classic SPP and BLE support are future requirements. Keep transport concerns separate from vehicle protocol and UI code; do not imply a transport is implemented until it is.
+- Build MotoScan as an offline-capable Progressive Web App first. Android is the future native target; keep the web project portable for a later Android wrapper.
+- Do not add login, cloud services, analytics, Supabase, or Firebase.
+- Never display fabricated vehicle telemetry or diagnostic trouble codes. Clearly label unavailable data and simulated states.
+- Do not claim Bluetooth or OBD-II support until a real transport, protocol implementation, and vehicle test exist.
+- Keep vehicle and scan data local. Do not transmit it to a service.
 
 ## Architecture
 
-- Keep route files in `app/` focused on navigation and screen composition.
-- Put reusable UI in `src/components/`, feature screens and feature logic in `src/features/`, and shared domain types in `src/domain/`.
-- Put SQLite setup, schema migrations, and repositories in `src/data/`; screens and features should use repositories rather than issuing ad hoc SQL.
-- Put OBD-II parsing and protocol logic in `src/obd/`. Keep it independent of React components and Bluetooth transports.
-- Define transport interfaces and platform adapters under `src/transport/`; native Android implementations can be added when Bluetooth work begins.
-- Keep app-wide providers, configuration, and utilities in `src/providers/`, `src/config/`, and `src/utils/` respectively. Avoid oversized catch-all modules.
-- Prefer small modules with explicit TypeScript types and one-way dependencies: routes/features -> domain/services -> data or transport interfaces.
+- Keep the Vite entry point in `index.html` and React UI in `src/`.
+- Keep reusable UI components separate from feature logic as the app grows.
+- Isolate OBD-II domain models and parsing from UI and transport adapters.
+- Persist app data locally and version any schema changes. Prefer browser storage suitable for offline operation; do not add a backend.
+- Keep the GitHub Pages base path `/motoscan/` in the production build and `/` in local development.
+- Keep the PWA service worker focused on caching the static app shell and explicitly safe assets.
 
-## Implementation rules
+## Implementation
 
-- Write original code for this project; do not copy code from other projects.
-- Use TypeScript for application code and preserve strict type checking.
-- Keep the app useful without network access. Any future network feature requires explicit product approval and must not become a startup dependency.
-- Store diagnostic history locally and use explicit, versioned SQLite migrations for schema changes.
-- Request only Android permissions needed for a user-visible feature, and explain Bluetooth permission behavior in the UI when implemented.
-- Do not commit credentials, signing keys, local machine configuration, or generated secrets.
-- Use GitHub for version control. Keep changes focused and describe user-facing behavior in commit or pull request summaries.
-- Add dependencies only when they support an agreed requirement; prefer Expo-compatible packages and document any native build configuration they require.
-- Do not claim a feature works on a platform or adapter until it has been implemented and verified there.
-
-## Proposed initial structure
-
-```text
-app/                    Expo Router layouts and route entry points
-  (tabs)/               Main tab routes
-src/
-  components/           Shared presentational components
-  config/               App configuration and constants
-  data/
-    db/                 SQLite initialization and migrations
-    repositories/       Local persistence access
-  domain/               Shared entities and business types
-  features/
-    dashboard/          Connection and vehicle status UI
-    diagnostics/        Trouble-code and live-data screens
-    history/            Saved scans and session history
-  obd/                  OBD-II commands, parsing, and protocol services
-  providers/            React context and app-level providers
-  transport/            Bluetooth transport contracts and adapters
-  utils/                Small shared utilities
-assets/                 App icons, fonts, and static assets
-```
-
-This is a starting point, not a requirement to create empty folders before they are needed.
+- Write original MotoScan code. Do not copy code from another application.
+- Use TypeScript and preserve strict checks.
+- Keep Android first in product decisions while ensuring the PWA remains responsive on desktop and mobile browsers.
+- Use GitHub Actions to build and deploy the static PWA to GitHub Pages.
+- Keep dependencies minimal and prefer well-maintained packages. Do not add Bluetooth dependencies before the transport design is agreed.
+- Never commit credentials, signing keys, local configuration, build output, or dependency directories.
+- Verify production builds and the Pages base path after app-shell or routing changes.
