@@ -1,0 +1,479 @@
+html[data-theme='light'],
+html[data-theme='light-liquid'] {
+  color-scheme: light;
+  color: #17212b;
+  background: #edf2f4;
+  --bg: #edf2f4;
+  --panel: #ffffff;
+  --panel-2: #f7f9fa;
+  --border: #d6dfe4;
+  --muted: #64717d;
+  --text: #17212b;
+}
+
+html[data-theme='light'] body,
+html[data-theme='light-liquid'] body {
+  color: #17212b;
+  background: #edf2f4;
+}
+
+html[data-theme='light'] .app-shell,
+html[data-theme='light-liquid'] .app-shell {
+  color: #17212b;
+  background: radial-gradient(ellipse at 80% -20%, rgba(52, 128, 133, .09), transparent 46%), var(--bg);
+}
+
+html[data-theme='light'] .sidebar,
+html[data-theme='light-liquid'] .sidebar {
+  background: #f7f9fa;
+  border-color: #dce3e7;
+}
+
+html[data-theme='light'] .topbar,
+html[data-theme='light-liquid'] .topbar,
+html[data-theme='light'] .sidebar-footer,
+html[data-theme='light-liquid'] .sidebar-footer,
+html[data-theme='light'] .local-storage-note,
+html[data-theme='light-liquid'] .local-storage-note {
+  border-color: #dce3e7;
+}
+
+html[data-theme='light'] .brand,
+html[data-theme='light-liquid'] .brand,
+html[data-theme='light'] .page-heading h1,
+html[data-theme='light-liquid'] .page-heading h1,
+html[data-theme='light'] .connection-content h2,
+html[data-theme='light-liquid'] .connection-content h2,
+html[data-theme='light'] .section-title-row h2,
+html[data-theme='light-liquid'] .section-title-row h2,
+html[data-theme='light'] .panel-heading h2,
+html[data-theme='light-liquid'] .panel-heading h2,
+html[data-theme='light'] .garage-copy strong,
+html[data-theme='light-liquid'] .garage-copy strong,
+html[data-theme='light'] .empty-state strong,
+html[data-theme='light-liquid'] .empty-state strong,
+html[data-theme='light'] .latest-empty strong,
+html[data-theme='light-liquid'] .latest-empty strong,
+html[data-theme='light'] .section-empty-page strong,
+html[data-theme='light-liquid'] .section-empty-page strong,
+html[data-theme='light'] .appearance-heading h2,
+html[data-theme='light-liquid'] .appearance-heading h2,
+html[data-theme='light'] .theme-option-copy strong,
+html[data-theme='light-liquid'] .theme-option-copy strong,
+html[data-theme='light'] .bluetooth-info strong,
+html[data-theme='light-liquid'] .bluetooth-info strong {
+  color: #17212b;
+}
+
+html[data-theme='light'] .garage-switcher,
+html[data-theme='light-liquid'] .garage-switcher,
+html[data-theme='light'] .date-chip,
+html[data-theme='light-liquid'] .date-chip,
+html[data-theme='light'] .metric-card,
+html[data-theme='light-liquid'] .metric-card,
+html[data-theme='light'] .panel,
+html[data-theme='light-liquid'] .panel,
+html[data-theme='light'] .theme-option,
+html[data-theme='light-liquid'] .theme-option {
+  background: #ffffff;
+  border-color: #d6dfe4;
+}
+
+html[data-theme='light'] .nav-item,
+html[data-theme='light-liquid'] .nav-item,
+html[data-theme='light'] .breadcrumbs,
+html[data-theme='light-liquid'] .breadcrumbs,
+html[data-theme='light'] .breadcrumbs strong,
+html[data-theme='light-liquid'] .breadcrumbs strong,
+html[data-theme='light'] .page-subtitle,
+html[data-theme='light-liquid'] .page-subtitle,
+html[data-theme='light'] .section-title-row p,
+html[data-theme='light-liquid'] .section-title-row p,
+html[data-theme='light'] .metric-label,
+html[data-theme='light-liquid'] .metric-label,
+html[data-theme='light'] .metric-detail,
+html[data-theme='light-liquid'] .metric-detail,
+html[data-theme='light'] .empty-state p,
+html[data-theme='light-liquid'] .empty-state p,
+html[data-theme='light'] .latest-empty p,
+html[data-theme='light-liquid'] .latest-empty p,
+html[data-theme='light'] .section-empty-page p,
+html[data-theme='light-liquid'] .section-empty-page p,
+html[data-theme='light'] .theme-option-copy small,
+html[data-theme='light-liquid'] .theme-option-copy small,
+html[data-theme='light'] .bluetooth-info p,
+html[data-theme='light-liquid'] .bluetooth-info p {
+  color: #5e6d79;
+}
+
+html[data-theme='light'] .nav-item.active,
+html[data-theme='light-liquid'] .nav-item.active {
+  color: #126456;
+  background: #dff2ed;
+}
+
+html[data-theme='light'] .connection-card,
+html[data-theme='light-liquid'] .connection-card {
+  border-color: #b9d9d4;
+  background: linear-gradient(110deg, #e5f4f0, #e9f1f3 70%, #e8eff3);
+}
+
+html[data-theme='light'] .connection-content h2,
+html[data-theme='light-liquid'] .connection-content h2 {
+  color: #152d2a;
+}
+
+html[data-theme='light'] .connection-content > p,
+html[data-theme='light-liquid'] .connection-content > p,
+html[data-theme='light'] .browser-note,
+html[data-theme='light-liquid'] .browser-note {
+  color: #536b67;
+}
+
+html[data-theme='light'] .metric-value,
+html[data-theme='light-liquid'] .metric-value {
+  color: #263541;
+}
+
+html[data-theme='light'] .main-footer,
+html[data-theme='light-liquid'] .main-footer,
+html[data-theme='light'] .local-storage-note,
+html[data-theme='light-liquid'] .local-storage-note {
+  color: #687781;
+}
+
+html[data-theme='dark-liquid'],
+html[data-theme='light-liquid'] {
+  --liquid-edge: rgba(119, 213, 202, .24);
+}
+
+html[data-theme='dark-liquid'] body,
+html[data-theme='light-liquid'] body {
+  background-image: radial-gradient(ellipse at 10% 0%, rgba(51, 183, 165, .12), transparent 36%), radial-gradient(ellipse at 95% 80%, rgba(108, 132, 230, .11), transparent 35%);
+  background-attachment: fixed;
+}
+
+html[data-theme='dark-liquid'] .app-shell {
+  background: radial-gradient(ellipse at 12% 4%, rgba(49, 187, 165, .14), transparent 38%), radial-gradient(ellipse at 94% 82%, rgba(114, 118, 223, .14), transparent 36%), #0d1117;
+}
+
+html[data-theme='light-liquid'] .app-shell {
+  background: radial-gradient(ellipse at 12% 4%, rgba(67, 182, 164, .15), transparent 38%), radial-gradient(ellipse at 94% 82%, rgba(135, 127, 224, .13), transparent 36%), #edf2f4;
+}
+
+html[data-theme='dark-liquid'] .sidebar,
+html[data-theme='dark-liquid'] .topbar,
+html[data-theme='dark-liquid'] .panel,
+html[data-theme='dark-liquid'] .metric-card,
+html[data-theme='dark-liquid'] .garage-switcher,
+html[data-theme='dark-liquid'] .date-chip,
+html[data-theme='dark-liquid'] .theme-option,
+html[data-theme='dark-liquid'] .bluetooth-info,
+html[data-theme='light-liquid'] .sidebar,
+html[data-theme='light-liquid'] .topbar,
+html[data-theme='light-liquid'] .panel,
+html[data-theme='light-liquid'] .metric-card,
+html[data-theme='light-liquid'] .garage-switcher,
+html[data-theme='light-liquid'] .date-chip,
+html[data-theme='light-liquid'] .theme-option,
+html[data-theme='light-liquid'] .bluetooth-info {
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+}
+
+html[data-theme='dark-liquid'] .sidebar {
+  background: rgba(16, 21, 28, .76);
+}
+
+html[data-theme='light-liquid'] .sidebar {
+  background: rgba(247, 249, 250, .78);
+}
+
+html[data-theme='dark-liquid'] .panel,
+html[data-theme='dark-liquid'] .metric-card,
+html[data-theme='dark-liquid'] .theme-option,
+html[data-theme='dark-liquid'] .bluetooth-info {
+  border-color: var(--liquid-edge);
+  background: linear-gradient(145deg, rgba(29, 43, 51, .77), rgba(18, 26, 34, .8));
+}
+
+html[data-theme='light-liquid'] .panel,
+html[data-theme='light-liquid'] .metric-card,
+html[data-theme='light-liquid'] .theme-option,
+html[data-theme='light-liquid'] .bluetooth-info {
+  border-color: rgba(75, 151, 151, .24);
+  background: linear-gradient(145deg, rgba(255, 255, 255, .82), rgba(236, 247, 247, .78));
+}
+
+.diagnostics-page,
+.appearance-section {
+  margin-top: 4px;
+}
+
+.diagnostics-page .panel-heading {
+  gap: 16px;
+}
+
+.action-button {
+  border: 1px solid #39786e;
+  border-radius: 6px;
+  padding: 9px 13px;
+  color: #d7fff5;
+  background: #1d413b;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.action-button:disabled {
+  cursor: not-allowed;
+  opacity: .48;
+}
+
+html[data-theme^='light'] .action-button {
+  color: #124d42;
+  background: #dff2ed;
+  border-color: #a9d3c8;
+}
+
+.diagnostics-page .empty-state {
+  margin-bottom: 6px;
+}
+
+.inline-error {
+  border-left: 2px solid #e5947f;
+  padding: 7px 10px;
+  color: #f1ad9f;
+  font-size: 11px;
+}
+
+html[data-theme^='light'] .inline-error {
+  color: #9b382d;
+}
+
+.code-list {
+  list-style: none;
+  margin: 18px 0 4px;
+  padding: 0;
+}
+
+.code-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  border-top: 1px solid var(--border);
+  padding: 13px 2px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.code-list code {
+  color: #e6bd72;
+  font: 600 12px var(--mono);
+}
+
+html[data-theme^='light'] .code-list code {
+  color: #815915;
+}
+
+.safety-note {
+  margin: 13px 2px;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.appearance-section {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 20px;
+  background: var(--panel);
+}
+
+.appearance-heading h2 {
+  margin: 6px 0 0;
+  color: var(--text);
+  font-size: 16px;
+}
+
+.appearance-heading p {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.theme-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 19px;
+}
+
+.theme-option {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: 100px minmax(0, 1fr) 20px;
+  align-items: center;
+  gap: 13px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px;
+  color: var(--text);
+  background: var(--panel-2);
+  text-align: left;
+  cursor: pointer;
+}
+
+.theme-option.selected {
+  border-color: #58b9a8;
+  box-shadow: 0 0 0 1px #58b9a833;
+}
+
+.theme-preview {
+  height: 59px;
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+  border: 1px solid rgba(128, 148, 164, .27);
+  border-radius: 6px;
+  padding: 7px;
+  position: relative;
+  overflow: hidden;
+  background: #10151c;
+}
+
+.theme-preview i {
+  width: 15px;
+  height: 42px;
+  border-radius: 3px;
+  background: #1a232d;
+}
+
+.theme-preview i:first-child {
+  width: 26px;
+  background: #192a2a;
+}
+
+.theme-preview i:nth-child(2) {
+  flex: 1;
+  background: #202b37;
+}
+
+.theme-preview b {
+  position: absolute;
+  left: 39px;
+  top: 15px;
+  width: 44px;
+  height: 17px;
+  border-radius: 4px;
+  background: #55d6c2;
+  opacity: .7;
+}
+
+.theme-light .theme-preview,
+.theme-light-liquid .theme-preview {
+  background: #edf2f4;
+}
+
+.theme-light .theme-preview i,
+.theme-light-liquid .theme-preview i {
+  background: #fff;
+}
+
+.theme-light .theme-preview i:first-child,
+.theme-light-liquid .theme-preview i:first-child {
+  background: #daeeea;
+}
+
+.theme-light-liquid .theme-preview {
+  background: linear-gradient(135deg, #d9f1ec, #e8e7fa 80%);
+}
+
+.theme-dark-liquid .theme-preview {
+  background: linear-gradient(135deg, #162c2c, #282642 85%);
+}
+
+.theme-option-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.theme-option-copy strong {
+  color: var(--text);
+  font-size: 12px;
+}
+
+.theme-option-copy small {
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.45;
+}
+
+.theme-check {
+  width: 19px;
+  height: 19px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  color: #102a26;
+  background: transparent;
+  font-size: 11px;
+}
+
+.theme-option.selected .theme-check {
+  border-color: #69c6b4;
+  background: #69c6b4;
+}
+
+.bluetooth-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 13px;
+  min-height: 0;
+}
+
+.bluetooth-info-icon {
+  color: #6bc8b7;
+  font-size: 23px;
+}
+
+.bluetooth-info strong {
+  color: var(--text);
+  font-size: 11px;
+}
+
+.bluetooth-info p {
+  max-width: 720px;
+  margin: 5px 0 0;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.connection-status.connected {
+  color: #87dcca;
+}
+
+.connection-status.connected .pulse-dot {
+  background: #61d7b9;
+  box-shadow: 0 0 8px #61d7b988;
+}
+
+@media (max-width: 720px) {
+  .theme-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .appearance-section {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 430px) {
+  .theme-option {
+    grid-template-columns: 75px minmax(0, 1fr) 20px;
+    gap: 9px;
+    padding: 9px;
+  }
+}
